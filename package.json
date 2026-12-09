@@ -18,8 +18,8 @@
 	},
 	"dependencies": {
 		"@astrojs/cloudflare": "14.4.10",
-		"@iconify-json/lucide": "1.2.163",
-		"@iconify-json/material-symbols-light": "1.2.102",
+		"@iconify-json/lucide": "1.2.164",
+		"@iconify-json/material-symbols-light": "1.2.103",
 		"@iconify-json/simple-icons": "1.2.105",
 		"@tailwindcss/vite": "4.3.5",
 		"temporal-polyfill": "1.0.9"
