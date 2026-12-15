@@ -49,8 +49,8 @@ importers:
         specifier: 10.16.0
         version: 10.16.0(jiti@2.7.0)
       pnpm:
-        specifier: 10.34.9
-        version: 10.34.9
+        specifier: 10.34.10
+        version: 10.34.10
       prettier:
         specifier: 3.10.2
         version: 3.10.2
@@ -3647,8 +3647,8 @@ packages:
     resolution: {integrity: sha512-Nc3IT5yHzflTfbjgqWcCPpo7DaKy4FnpB0l/zCAW0Tc7jxAiuqSxHasntB3D7887LSrA93kDJ9IXovxJYxyLCA==}
     engines: {node: '>=4'}
 
-  pnpm@10.34.9:
-    resolution: {integrity: sha512-9JtajqD97bRLs8DB1ldQkqU8KVDZW3rRXfEfF5dId6LeOgHAfpNOmyjOcW5RwJqUlixzBtCb4uHksYqMh2L9Mg==}
+  pnpm@10.34.10:
+    resolution: {integrity: sha512-0/VP2B0ZRYbSINWus5ieYnqjzQrYomFiuuKkpuCkF41emQVtjTP2MDSwYz2pQsf1n4Q7q6Nxapg3qCbJqqAeSg==}
     engines: {node: '>=18.12'}
     hasBin: true
 
@@ -8407,7 +8407,7 @@ snapshots:
 
   pluralize@8.0.0: {}
 
-  pnpm@10.34.9: {}
+  pnpm@10.34.10: {}
 
   possible-typed-array-names@1.1.0: {}
 
