@@ -17,7 +17,7 @@
 		"typecheck": "tsc --noEmit && astro check"
 	},
 	"dependencies": {
-		"@astrojs/cloudflare": "14.4.10",
+		"@astrojs/cloudflare": "15.0.0",
 		"@iconify-json/lucide": "1.2.166",
 		"@iconify-json/material-symbols-light": "1.2.104",
 		"@iconify-json/simple-icons": "1.2.107",
